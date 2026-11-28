@@ -18,7 +18,7 @@
 
 ---
 
-DOWNLOAD LINK === https://github.com/anunaysrivastava04-coder/DSA-TRACKER/blob/main/DSA-Tracker-v2.1.1-extension.zip
+DOWNLOAD LINK === https://github.com/anunaysrivastava04-coder/DSA-TRACKER/blob/main/DSA-Tracker-v2_1_10-extension.zip
 
 ## 🌟 Overview
 
